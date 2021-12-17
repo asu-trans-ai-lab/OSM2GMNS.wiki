@@ -10,7 +10,7 @@ Building and Visualizing a Model from Scratch with OSM2GMNS and QGIS [Tutorial v
 
 How-to Guide - Problem oriented
 
-* [User Guide](https://github.com/asu-trans-ai-lab/osm2gmns/wiki/User-Guide)
+* [User Guide](https://osm2gmns.readthedocs.io/en/latest/)
 * [Test data sets](https://github.com/asu-trans-ai-lab/osm2gmns/wiki/test-data-sets)
 * [[Tips & Tricks]]
 * [[Frequently Asked Questions]]
